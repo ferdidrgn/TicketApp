@@ -172,3 +172,5 @@ node_modules/
 # Widget Preview related
 .widget_preview/
 site-dist/
+
+/_app_gorseller
