@@ -19,6 +19,7 @@ import '../../../team/presentation/pages/team_manager_page.dart';
 import '../../../team/presentation/providers/team_providers.dart';
 import '../providers/app_version_provider.dart';
 import '../widgets/announcement_switch_row.dart';
+import '../widgets/app_icon_picker.dart';
 import '../widgets/preference_widgets.dart';
 
 /// AYARLAR — sade bir "tercihler" sayfası. Sahibinin en sevdiği özellik
@@ -139,6 +140,8 @@ class AppSettingsPage extends ConsumerWidget {
         const ThemeStylePicker(),
         const SizedBox(height: AppSpacing.xxl),
         const AccentColorPalette(),
+        const SizedBox(height: AppSpacing.xxl),
+        const AppIconPicker(),
       ];
 
   List<Widget> _language(final BuildContext context) {

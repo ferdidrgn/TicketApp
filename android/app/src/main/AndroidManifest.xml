@@ -36,7 +36,7 @@
         android:allowBackup="false"
         android:fullBackupContent="false"
         android:hardwareAccelerated="true"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/tiatrol_icon_classic"
         android:label="TiyatRol App"
         android:networkSecurityConfig="@xml/network_security_config"
         android:usesCleartextTraffic="false">
@@ -82,12 +82,6 @@
             <meta-data
                 android:name="io.flutter.embedding.android.NormalTheme"
                 android:resource="@style/NormalTheme" />
-
-            <!-- 🚀 App Launcher Intent -->
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
 
             <!--
                 🔗 HTTPS Deep Links (App Links - Auto-verified)
@@ -148,6 +142,32 @@
             </intent-filter>
 
         </activity>
+
+        <!-- Launcher aliases let the user switch the home-screen icon. -->
+        <activity-alias
+            android:name=".MainActivityClassic"
+            android:enabled="true"
+            android:exported="true"
+            android:icon="@mipmap/tiatrol_icon_classic"
+            android:label="TiyatRol App"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
+        <activity-alias
+            android:name=".MainActivityRibbon"
+            android:enabled="false"
+            android:exported="true"
+            android:icon="@mipmap/tiatrol_icon_ribbon"
+            android:label="TiyatRol App"
+            android:targetActivity=".MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity-alias>
 
         <!-- Flutter embedding -->
         <meta-data

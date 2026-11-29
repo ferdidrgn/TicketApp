@@ -115,6 +115,7 @@ flutter:
     - assets/images/tiyatrol_logo.png
     - assets/images/main_theatre.png
     - assets/images/app_icon_master.png
+    - assets/app_icons/
     - assets/rive/
     - assets/maps/dark_map_style.json
 
@@ -148,8 +149,7 @@ flutter:
 # ================================================
 # APP ICON — TÜM PLATFORMLAR (Android/iOS/Web)
 # ================================================
-# Kaynak: assets/images/app_icon_master.png (2000x2000, düz köşeli, arka
-# planı zaten koyu lacivert #0A1628 dolu kare).
+# Kaynak: assets/images/app_icon_master.png (TiyatRol bordo maske ikonu).
 # 🔥 DÜZELTME: Android 8.0+ (API 26+) launcher'ları KENDİ maskesini
 # (bu ekranda dairesel) uyguluyor — `adaptive_icon_background` hiç
 # verilmeyince flutter_launcher_icons bu maskenin arkasını beyaz/gri
@@ -166,13 +166,13 @@ flutter_launcher_icons:
   ios: true
   image_path: "assets/images/app_icon_master.png"
   min_sdk_android: 21
-  adaptive_icon_background: "#0A1628"
+  adaptive_icon_background: "#2B0F18"
   adaptive_icon_foreground: "assets/images/app_icon_master.png"
   web:
     generate: true
     image_path: "assets/images/app_icon_master.png"
-    background_color: "#0A1628"
-    theme_color: "#0A1628"
+    background_color: "#2B0F18"
+    theme_color: "#2B0F18"
 
 # ================================================
 # NATIVE SPLASH SCREEN CONFIGURATION
